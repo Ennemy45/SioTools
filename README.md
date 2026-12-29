@@ -47,6 +47,6 @@
 
 <div align="center">
 
-Разработано **[Sio00i](https://t.me)** • Связь и предложения: [@Sio00i](https://t.me)
+Связь и предложения: [t.me](https://t.me.sio00i)
 
 </div>
