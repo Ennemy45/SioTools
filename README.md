@@ -25,25 +25,6 @@
 
 ---
 
-## 🚀 Установка и запуск
-
-1. Скачайте **`SioTools.exe`** из раздела [Releases](https://github.com), а также нужные вам утилиты из их репозиториев:
-   * [Скачать Defender Control]([Ennemy45/DefenderControl](https://github.com/Ennemy45/DefenderControl))
-   * [Скачать QuickClip]([Ennemy45/Quickclip](https://github.com/Ennemy45/QuickClip))
-   * [Скачать CleanSweep]([Ennemy45/CleanSweep]https://github.com/Ennemy45/CleanSweep)
-2. Поместите все `.exe` файлы в одну папку (например, `C:\SioTools`) или укажите пути к ним через кнопку **`⚙`** внутри лаунчера.
-3. Запустите **`SioTools.exe`**.
-
-> **💡 Совет:** Чтобы лаунчер запускался вместе с Windows, нажмите `Win + R`, введите `shell:startup` и перетащите туда ярлык от `SioTools.exe`.
-
----
-
-## ⚠️ Важные примечания
-
-* **Для работы `Defender Control`:** в параметрах *Безопасность Windows → Защита от вирусов и угроз → Управление настройками* один раз вручную отключите **«Защиту от подделки» (Tamper Protection)**, иначе Windows заблокирует программное изменение статуса антивируса.
-* **Предупреждение Windows SmartScreen:** так как `.exe` файлы собраны через PyInstaller без платной цифровой подписи, при первом запуске Windows может показать окно *«Система Windows защитила ваш компьютер»*. Нажмите **«Подробнее» → «Выполнить в любом случае»**.
-
----
 
 <div align="center">
 
