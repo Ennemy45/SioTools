@@ -28,9 +28,9 @@
 ## 🚀 Установка и запуск
 
 1. Скачайте **`SioTools.exe`** из раздела [Releases](https://github.com), а также нужные вам утилиты из их репозиториев:
-   * [Скачать Defender Control]([https://github.com](https://github.com/Ennemy45/DefenderControl))
-   * [Скачать QuickClip]([https://github.com](https://github.com/Ennemy45/QuickClip))
-   * [Скачать CleanSweep]([Ennemy45/CleanSweep]https://github.com/Ennemy45/CleanSweep))
+   * [Скачать Defender Control]([Ennemy45/DefenderControl](https://github.com/Ennemy45/DefenderControl))
+   * [Скачать QuickClip]([Ennemy45/Quickclip](https://github.com/Ennemy45/QuickClip))
+   * [Скачать CleanSweep]([Ennemy45/CleanSweep]https://github.com/Ennemy45/CleanSweep)
 2. Поместите все `.exe` файлы в одну папку (например, `C:\SioTools`) или укажите пути к ним через кнопку **`⚙`** внутри лаунчера.
 3. Запустите **`SioTools.exe`**.
 
